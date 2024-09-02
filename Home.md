@@ -1,1 +1,1 @@
-Welcome to the HighMod wiki!
+# 👋 Welcome to the HighMod wiki!
